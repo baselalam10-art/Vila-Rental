@@ -1,0 +1,465 @@
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+body.dark-mode .topHeader,
+body.dark-mode .Header,
+body.dark-mode .container,
+body.dark-mode .footer {
+  background-color: #2a2a2a;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6,
+body.dark-mode p,
+body.dark-mode span,
+body.dark-mode li,
+body.dark-mode label,
+body.dark-mode a {
+  color: #ffffff;
+}
+
+body.dark-mode .HeaderContent h1 {
+  color: #f35525;
+}
+
+#theme-toggle {
+  background-color: #f35525;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+body.dark-mode .cover-box,
+body.dark-mode .call,
+body.dark-mode .contact-form,
+body.dark-mode .form-group input,
+body.dark-mode .form-group textarea {
+  background-color: #2a2a2a;
+  color: #ffffff;
+  border-color: #444;
+}
+
+body.dark-mode .call-span {
+  color: #aaa;
+}
+
+body.dark-mode #Schedule {
+  background-color: #f35525;
+  color: #fff;
+}
+
+body.dark-mode .border-buttom {
+  border-bottom-color: #444;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.flex {
+  display: flex;
+}
+
+.listStyle {
+  list-style: none;
+}
+
+.span {
+  display: block;
+}
+
+.text-decoration {
+  text-decoration: none;
+}
+
+.align {
+  align-items: center;
+}
+
+.spaceBetween {
+  justify-content: space-between;
+}
+
+.border-buttom {
+  border-bottom: 1px solid #eee;
+}
+
+.topHeader {
+  width: 70%;
+  margin: 0 auto;
+  height: 70px;
+}
+
+.Header {
+  transition: all 0.5s ease;
+}
+
+.header-scrolled {
+  position: fixed;
+  top: 0;
+  z-index: 100;
+  background-color: #fff;
+  width: 100%;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header-scrolled .topHeader {
+  height: 50px;
+  transition: all 0.5s ease;
+}
+
+.header-scrolled .HeaderContent {
+  height: 80px;
+  transition: all 0.5s ease;
+}
+
+.borderRight {
+  border: 1px solid #eee;
+  height: 20px;
+  margin: 0 0px 0 10px;
+}
+
+.topHederLeft ul li {
+  padding: 15px;
+  font-size: 14px;
+  color: #7a7a7a;
+}
+
+.topHederRight ul {
+  gap: 10px;
+}
+
+.topHederLeft ul img {
+  width: 30px;
+  padding: 0 13px;
+}
+
+.topHederRight ul img {
+  width: 30px;
+}
+
+.HeaderContent {
+  margin: 0 auto;
+  width: 70%;
+  height: 100px;
+}
+
+.HeaderContent h1 {
+  line-height: 100px;
+  font-size: 32px;
+  color: #000;
+  font-weight: bold;
+  letter-spacing: -1px;
+  
+}
+
+.HeaderContentRight ul {
+  gap: 30px;
+  font-size: 18px;
+}
+
+.HeaderContentRight ul a {
+  color: #1e1e1e;
+}
+
+#ColorRed {
+  color: #f35525;
+}
+
+.HeaderContentRight ul a:hover {
+  color: #f35525;
+}
+/* <!-- هون التعديل  --> */
+#schedule {
+  display: flex;
+  align-items: center;
+  padding: 13px 20px 13px 52px;
+  border-radius: 50px;
+  border: none;
+  color: white;
+  background: black;
+  overflow: visible;
+  position: relative;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+/* <!-- هون التعديل  --> */
+.icon-scheduale {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  left: 0;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  background-color: orangered;
+}
+/* <!-- هون التعديل  --> */
+.icon-scheduale img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  padding: -10px 0 10px;
+}
+
+/* <!-- انتهى  التعديل  --> */
+.Header h1 {
+  margin: 0 0px 0 26px;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  background-color: white;
+}
+.page-heading {
+  position: relative;
+  text-align: center;
+  height: 500px;
+}
+
+.page-heading img {
+  width: 100%;
+  height: 370px;
+}
+
+.cover-box {
+  background-color: #fff;
+  color: #1e1e1e;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  padding: 10px 25px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+.cover-txt {
+  font-size: 48px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #fff;
+}
+.row {
+  position: absolute;
+  top: 150px;
+  left: 780px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+}
+.avatar {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.avatar img {
+  width: 60px;
+  height: 60px;
+}
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.contact-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2a2a2a;
+  margin: 0;
+}
+.contact-label {
+  font-size: 16px;
+  font-weight: 400;
+  color: #8a8a8a;
+  margin: 0;
+}
+.main {
+  width: 37%;
+}
+.main h1 {
+  font-weight: 900;
+  font-size: 37px;
+}
+.main h4 {
+  color: #eb606a;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-weight: 900;
+}
+.main-p {
+  line-height: 2;
+  font-size: 16px;
+}
+.main,
+.main2 {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.continer-footer {
+  padding: 40px 0;
+  background-color: #fff;
+}
+
+.container-call {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 260px;
+}
+
+.call {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.call-img {
+  width: 60px;
+  height: 60px;
+}
+
+.call h6 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e1e1e;
+}
+
+.call-span {
+  display: block;
+  margin-top: 5px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #8a8a8a;
+}
+
+.contact-section {
+  padding: 20px 20px;
+  background: #fff;
+  width: 40%;
+}
+
+.contact-form {
+  background: #fff;
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px gainsboro;
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 95%;
+  padding: 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 25px;
+  font-size: 14px;
+  color: #666;
+  background: #f9f9f9;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #0a0a0a;
+  background: #fff;
+}
+
+.form-group textarea {
+  min-height: 150px;
+}
+
+.submit-btn {
+  background: #1e1e1e;
+  color: #fff;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #2d2d4c;
+}
+
+.footer p {
+  text-align: center;
+  line-height: 100px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.footer {
+  margin-top: 100px;
+  background-color: #1e1e1e;
+  height: 100px;
+}
+
+.footer p a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer p a:hover {
+  opacity: 0.75;
+}
+.map-img {
+  margin-top: 100px;
+}
+
+.left-secshin8 {
+  height: 820px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.left-secshin8 iframe {
+  width: 1490px;
+  height: 550px;
+  border: 0;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.15);
+}
+
+body.dark-mode #ulHeader li a {
+  color: #ffffff;
+}

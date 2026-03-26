@@ -1,0 +1,536 @@
+/* @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900"); */
+
+/* Dark Mode Styles */
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+body.dark-mode .topHeader,
+body.dark-mode .Header,
+body.dark-mode .bar,
+body.dark-mode .bar_villa,
+body.dark-mode .bar_apartment,
+body.dark-mode .bar_penthouse,
+body.dark-mode footer {
+  background-color: #2a2a2a;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6,
+body.dark-mode p,
+body.dark-mode span,
+body.dark-mode li,
+body.dark-mode label,
+body.dark-mode a {
+  color: #ffffff;
+}
+
+
+body.dark-mode #ulHeader li a{
+  color: #ffffff;
+
+}
+
+body.dark-mode .HeaderContent h1 {
+  color: #f35525;
+}
+
+#theme-toggle {
+  background-color: #f35525;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+body.dark-mode .luxury {
+  background-color: #4a4a4a;
+}
+
+body.dark-mode .visit-btn,
+body.dark-mode .A_visit {
+  background-color: #f35525;
+  color: #fff;
+}
+
+body.dark-mode .border-buttom,
+body.dark-mode #features li:last-child {
+  border-color: #444;
+}
+
+body.dark-mode .circle-1 {
+  background-color: #444;
+}
+
+* {
+    width: 0 auto;
+    height: 0 auto;
+    font-family: "Poppins", sans-serif;
+    ;
+}
+
+.header-area {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 75px;
+    max-width: 960px;
+    border-bottom: #484747;
+
+}
+
+.theTitle {
+    line-height: 100px;
+    font-size: 17px;
+    color: #1e1e1e;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-right: 20px;
+
+}
+
+
+.contacts {
+    margin-right: 250px;
+}
+
+.contacts img {
+    width: 550px;
+}
+
+.socials {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-left: 200px;
+
+
+}
+
+.facebook,
+.twitter,
+.linkedin,
+.instagram {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #7a7a7a;
+    background-color: #cdcdcd;
+    cursor: pointer;
+
+}
+
+.sub-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 75px;
+}
+
+
+.lists ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 55px;
+    font-size: 20px;
+    margin: 30px;
+    font-weight: 440;
+
+}
+
+.lists {
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.orange {
+    color: #ff6a2c;
+}
+
+.visit-btn {
+    display: flex;
+    align-items: center;
+    padding: 13px 35px 13px 65px;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    background: black;
+    overflow: visible;
+    position: relative;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+.icon {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    left: 0;
+    border-radius: 50%;
+    width: 54px;
+    height: 54px;
+    background-color: orangered;
+}
+
+.icon img {
+    border-radius: 50%;
+    padding: -10px 0 10px;
+}
+
+
+figure {
+    background-image: url(../images/page-heading-bg.jpg);
+    background-position: center;
+    background-size: contain;
+    padding: 110px 0px;
+    text-align: center;
+
+    margin: 0;
+}
+
+figure h2 {
+    font-family: "Poppins", sans-serif;
+    font-weight: bolder;
+    font-size: 60px;
+    line-height: 1;
+    letter-spacing: 0.5px;
+    color: #fff;
+}
+
+figure button {
+    background-color: white;
+    padding: 11px 28px;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 30px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 125px;
+
+}
+
+
+
+.properties,
+.properties-villa {
+    background-color: black;
+    color: white;
+    padding: 16px 30px;
+    font-size: 18px;
+    font-weight: 540;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.showAll {
+    background-color: orangered;
+    color: white;
+    padding: 16px 30px;
+    font-size: 18px;
+    font-weight: 540;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.bars {
+    display: grid;
+    grid-template-columns: repeat(3, 375px);
+    gap: 30px;
+    width: 100%;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+
+.bar,
+.bar_villa,
+.bar_apartment,
+.bar_penthouse {
+    background-color: #fafafa;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    border-radius: 12px;
+    box-sizing: border-box;
+
+}
+
+
+.bar img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+#features {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    font-size: 18px;
+}
+
+#info {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 17px;
+}
+
+.luxury {
+    background-color: #fbd9cf;
+    border-radius: 8px;
+    padding: 8px 15px;
+    font-size: 18px;
+    font-weight: 520;
+
+}
+
+.price {
+    font-weight: 800;
+    color: #f35525;
+    font-size: 25px;
+
+}
+
+.A_visit {
+    margin-top: 46px;
+    background-color: #1e1e1e;
+    color: white;
+    border-radius: 25px;
+    align-items: center;
+    padding: 13px 32px;
+    font-size: 16px;
+    font-weight: 530;
+    margin-left: 40px;
+    cursor: pointer;
+}
+
+#features li:last-child {
+    border-top: 1px solid #e5e5e5;
+    margin-top: 50px;
+}
+
+.floor {
+    margin-left: 25px;
+}
+
+.area-bold {
+    font-weight: 700;
+}
+
+.margin-area {
+    margin-left: 25px;
+}
+
+
+
+.circles {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 125px;
+
+}
+
+.circle-1 {
+    border: none;
+    width: 50px;
+    height: 50px;
+    line-height: 40px;
+    text-align: center;
+    background-color: #050505;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.circle-2 {
+    border: none;
+    width: 50px;
+    height: 50px;
+    line-height: 40px;
+    text-align: center;
+    background-color: #f35525;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 50%;
+}
+
+
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    height: 120px;
+    line-height: 120px;
+    font-size: 20px;
+}
+
+
+
+
+.flex {
+  display: flex;
+}
+
+.listStyle {
+  list-style: none;
+}
+
+.span {
+  display: block;
+}
+
+.text-decoration {
+  text-decoration: none;
+}
+
+.align {
+  align-items: center;
+}
+
+.spaceBetween {
+  justify-content: space-between;
+}
+
+.border-buttom {
+  border-bottom: 1px solid #eee;
+}
+
+.topHeader {
+  width: 70%;
+  margin: 0 auto;
+  height: 70px;
+}
+
+.Header {
+  transition: all 0.5s ease;
+}
+
+.header-scrolled {
+  position: fixed;
+  top: 0;
+  z-index: 100;
+  background-color: #fff;
+  width: 100%;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header-scrolled .topHeader {
+  height: 50px;
+  transition: all 0.5s ease;
+}
+
+.header-scrolled .HeaderContent {
+  height: 80px;
+  transition: all 0.5s ease;
+}
+
+.borderRight {
+  border: 1px solid #eee;
+  height: 20px;
+  margin: 0 0px 0 10px;
+}
+
+.topHederLeft ul li {
+  padding: 15px;
+  font-size: 14px;
+  color: #7a7a7a;
+}
+
+.topHederRight ul {
+  gap: 10px;
+}
+
+.topHederLeft ul img {
+  width: 30px;
+  padding: 0 13px;
+}
+
+.topHederRight ul img {
+  width: 30px;
+}
+
+.HeaderContent {
+  margin: 0 auto;
+  width: 70%;
+  height: 100px;
+}
+
+.HeaderContentRight ul {
+  gap: 30px;
+  font-size: 18px;
+}
+
+.HeaderContentRight ul a {
+  color: #1e1e1e;
+}
+
+#ColorRed {
+  color: #f35525;
+}
+
+.HeaderContentRight ul a:hover {
+  color: #f35525;
+}
+
+
+  /* <!-- هون التعديل  --> */
+#schedule {
+  display: flex;
+  align-items: center;
+  padding: 13px 20px 13px 52px;
+  border-radius: 50px;
+  border: none;
+  color: white;
+  background: black;
+  overflow: visible;
+  position: relative;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+  /* <!-- هون التعديل  --> */
+.icon-scheduale{
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  left: 0;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  background-color: orangered;
+}
+  /* <!-- هون التعديل  --> */
+.icon-scheduale img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  padding: -10px 0 10px;
+}
+
+  /* <!-- انتهى  التعديل  --> */
+
+.Header h1 {
+  margin: 0 0px 0 26px;
+}
